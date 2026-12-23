@@ -93,7 +93,7 @@ def renderizar_fotograma (paso):
             char = "\u2592" if abs(pos_rel) > 0.85 else "\u2593"
             lienzo[y] [x] = color_rgb(rojo, verde, azul, char)
            
-         # Suelo nevado denso con volumen brillo (aparece a partir del paso 3)
+         # Suelo nevado denso con volumen y brillo (aparece a partir del paso 3)
     if paso >= 3:
        for dy in range(-1, 5):
            ancho_nieve = 36 - abs(dy) * 4
