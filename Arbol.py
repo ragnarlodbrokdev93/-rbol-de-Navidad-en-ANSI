@@ -6,7 +6,7 @@ import time
 from typing import Any
 # Configuracion general
 ARCHIVO_AUDIO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "navidad.mp3")
-ALTO = 30 # Altura de árbol en filas de caracteres
+ALTO = 30 # Altura del árbol en filas de caracteres
 ANCHO = 90  # Anchura total del lienzo en columnas
 
 # Activa los colores ANSI en Windows si es necsario
@@ -168,7 +168,7 @@ def renderizar_fotograma (paso):
         lazo_blanco = (240, 240, 255)
         dibujar_regalo(lienzo, centro - 28, y_suelo, 9, 4,(130, 60, 200), lazo_dorado) # Morado izq
         dibujar_regalo(lienzo, centro - 17, y_suelo + 1, 11, 4, (45, 160, 75), lazo_dorado) # Verde
-        dibujar_regalo(lienzo, centro - 4, y_suelo + 2, 9, 4, (220, 50, 50), lazo_blanco)   # Rojo cento
+        dibujar_regalo(lienzo, centro - 4, y_suelo + 2, 9, 4, (220, 50, 50), lazo_blanco)   # Rojo centro
         dibujar_regalo(lienzo, centro + 7, y_suelo + 1, 11, 4, (40, 100, 220), lazo_dorado) # Azul
         dibujar_regalo(lienzo, centro + 20, y_suelo, 9, 4, (210, 45, 45), lazo_dorado)      # Rojo der 
         
@@ -180,7 +180,7 @@ def renderizar_fotograma (paso):
     # Ejecución Principal y Audio
     #=======================================
 
-  # Lanza mpg123 en segundo plano y en bucle infinito (--loop -1) si  existe el MP3
+  # Lanza mpg123 en segundo plano y en bucle infinito (--loop -1) si existe el MP3
 
 proceso_audio = None
 if os.path.exists(ARCHIVO_AUDIO):
