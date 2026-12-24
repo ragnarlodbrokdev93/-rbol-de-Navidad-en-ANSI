@@ -205,7 +205,7 @@ try:
         paso += 1
         time.sleep(0.35) # Pausa entre fotogramas (4 FPS)
 except KeyboardInterrupt: 
-    pass # cierra la terminal y la ejecución del Árbol de navidad y la música con ctrl + c
+    pass # Cierra la ejecución del Árbol de navidad y la música con ctrl + c
 finally:
     sys.stdout.write("\033[?25h\033[0m\n") # Restaura el cursor
     if proceso_audio:
