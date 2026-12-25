@@ -76,7 +76,7 @@ def renderizar_fotograma (paso):
         lienzo[y_actual] [x_actual] = color_rgb(200, 220, 255, "*")
     
     centro = ANCHO // 2
-    # Follaje del árbol (crece progresivamente hacia abajo en los primeros pasos)
+    # Follaje del árbol (Crece progresivamente hacia abajo en los primeros pasos)
     filas = min (ALTO - 2, paso * 6)
     for i in range (filas):
         y = i + 4
@@ -125,7 +125,7 @@ def renderizar_fotograma (paso):
                     col = (255, 240, 110) if es_centro else (245, 190, 30)
                     lienzo[dy] [inicio_x + dx] = color_rgb(*col, char_final)
                                                                             
-     # Girnaldas rojas gruesas y con volumen 3D (paso 5)
+     # Girnaldas rojas gruesas y con volumen 3D (Paso 5)
     if paso >= 5:
         for i in range(4, ALTO -3):
             y = i + 4
@@ -161,7 +161,7 @@ def renderizar_fotograma (paso):
             dibujar_esfera_3d(lienzo, ex, ey, rx, ry, col) 
         
                  
-    # Regalos en la base (aparecen de forma escalonada entre los pasos 5 y 7)
+    # Regalos en la base (Aparecen de forma escalonada entre los pasos 5 y 7)
     if paso >= 7:
         y_suelo= ALTO + 1
         lazo_dorado = (255, 215, 50)
