@@ -34,7 +34,7 @@ def dibujar_regalo(lienzo, x_inicio, y_inicio, ancho, alto, color_caja, color_la
     r0, g0, b0 = color_caja
     rl, gl, bl = color_lazo
     centro_x = x_inicio + ancho // 2
-   # Lazo Superior con volumen 
+   # Lazo superior con volumen 
     if 0 <= y_inicio -1 < len(lienzo):
          for dx in (-2, 3):
              if 0 <= centro_x + dx < ANCHO:
@@ -46,7 +46,7 @@ def dibujar_regalo(lienzo, x_inicio, y_inicio, ancho, alto, color_caja, color_la
         for dx in range(ancho):
             y, x = y_inicio + dy, x_inicio + dx
             if 0 <= y < len(lienzo) and 0 <= x < ANCHO:
-                # Sombreado 3D: más luz arriba a la izquierda, sombra abajo a la derecha
+                # Sombreado 3D: Más luz arriba a la izquierda, sombra abajo a la derecha
                 luz = 1.25 - (dx / max(1, ancho)) * 0.45 - (dy /max(1, alto)) * 0.35
                 # Lazo grueso (2 columnas en el centro y fila central)
                 if dx in (ancho // 2 - 1, ancho // 2) or dy == alto // 2:
@@ -93,7 +93,7 @@ def renderizar_fotograma (paso):
             char = "\u2592" if abs(pos_rel) > 0.85 else "\u2593"
             lienzo[y] [x] = color_rgb(rojo, verde, azul, char)
            
-         # Suelo nevado denso con volumen y brillo (aparece a partir del paso 3)
+         # Suelo nevado denso con volumen y brillo (Aparece a partir del paso 3)
     if paso >= 3:
        for dy in range(-1, 5):
            ancho_nieve = 36 - abs(dy) * 4
@@ -105,7 +105,7 @@ def renderizar_fotograma (paso):
                char_bn = "\u2593" if abs(dy) <= 1 else "\u2592"
                lienzo[ALTO + 2 + dy] [x] = color_rgb(r_n, g_n, b_n, char_bn)
                
-        # Estrella dorada rellena con brillo 3D (aparece en el paso 4)
+        # Estrella dorada rellena con brillo 3D (Aparece en el paso 4)
     if paso >= 4:
         estrella_rellena = [
             (0,"      #     "),
@@ -140,7 +140,7 @@ def renderizar_fotograma (paso):
                         else:
                             lienzo[y][x_g + dx] = color_rgb(185, 25, 25, "\u2593")
                             
-    # Esferas 3D multicolores sobre las ramas (aparecen a apartir del paso 6)   
+    # Esferas 3D multicolores sobre las ramas (Aparecen a apartir del paso 6)   
     if paso >= 6:
        esferas = [
            (centro - 2, 8, 2, 1, (220, 50, 50)),     # Roja arriba
